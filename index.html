@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RISC-II-8 Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>RISC-II-8 CPU Simulator</h1>
+  </header>
+
+  <main>
+    <section id="canvas-holder"></section>
+    <section class="panel">
+      <h2>Controls</h2>
+      <div class="buttons">
+        <button id="resetBtn">Reset</button>
+        <button id="stepBtn">Step</button>
+        <button id="runBtn">Run</button>
+        <button id="stopBtn">Stop</button>
+        <button id="loadBtn">Load Program</button>
+      </div>
+      <label for="programText">Program Memory</label>
+      <textarea id="programText" spellcheck="false"></textarea>
+      <p class="hint">Format: one instruction byte per line. Hex allowed: <code>0x12</code>, <code>12</code>, or binary <code>0b00010010</code>.</p>
+    </section>
+  </main>
+
+  <script src="js/isa.js"></script>
+  <script src="js/cpu.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/sketch.js"></script>
+</body>
+</html>
