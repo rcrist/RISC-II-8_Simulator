@@ -17,7 +17,7 @@
   We can replace this with the final RISC-II-8 ISA once defined.
 */
 
-const ISA = Object.freeze({
+const ISA = Object.freeze({  // freeze makes the object read only
   OPCODE: {
     ADD: 0b00,
     ADDI: 0b01,
